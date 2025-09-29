@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13"
+  },
+  "scripts": {
+    "serve": "browser-sync start --proxy \"http://127.0.0.1:8000\" --port 3001 --files \"public/*.php\" \"views/**/*.php\"",
+    "serve:noopen": "browser-sync start --proxy \"http://127.0.0.1:8000\" --no-open --files \"public/*.php\" \"views/**/*.php\""
+  }
+}
